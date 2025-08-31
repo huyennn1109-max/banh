@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Bánh Trung Thu Ngon</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff8f0;
+      color: #333;
+    }
+
+    header {
+      background: #b22222;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 40px;
+    }
+
+    nav {
+      background: #ffcc66;
+      text-align: center;
+      padding: 10px;
+    }
+
+    nav a {
+      text-decoration: none;
+      margin: 0 15px;
+      color: #b22222;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      background: url("https://i.imgur.com/VfGrb6N.jpg") no-repeat center;
+      background-size: cover;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 32px;
+      font-weight: bold;
+      text-shadow: 2px 2px 4px #000;
+    }
+
+    .container {
+      padding: 40px;
+      text-align: center;
+    }
+
+    .container h2 {
+      color: #b22222;
+      margin-bottom: 20px;
+    }
+
+    .products {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .product {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      width: 250px;
+      padding: 15px;
+      box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .product:hover {
+      transform: scale(1.05);
+    }
+
+    .product img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    footer {
+      background: #b22222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Bánh Trung Thu Ngon</h1>
+    <p>Hương vị truyền thống - Tinh hoa sum vầy</p>
+  </header>
+
+  <nav>
+    <a href="#">Trang Chủ</a>
+    <a href="#">Sản Phẩm</a>
+    <a href="#">Giới Thiệu</a>
+    <a href="#">Liên Hệ</a>
+  </nav>
+
+  <div class="hero">
+    Đón Trung Thu Trọn Vẹn Cùng Bánh Ngon
+  </div>
+
+  <div class="container">
+    <h2>Sản Phẩm Nổi Bật</h2>
+    <div class="products">
+      <div class="product">
+        <img src="https://i.imgur.com/ZdGZQwQ.jpg" alt="Bánh Trung Thu Thập Cẩm">
+        <h3>Bánh Thập Cẩm</h3>
+        <p>Đậm đà hương vị truyền thống, gói trọn tinh hoa đất trời.</p>
+      </div>
+      <div class="product">
+        <img src="https://i.imgur.com/Clq3M6L.jpg" alt="Bánh Trung Thu Đậu Xanh">
+        <h3>Bánh Đậu Xanh</h3>
+        <p>Ngọt thanh, mềm mịn, thích hợp cho mọi lứa tuổi.</p>
+      </div>
+      <div class="product">
+        <img src="https://i.imgur.com/vaz1iM8.jpg" alt="Bánh Trung Thu Trà Xanh">
+        <h3>Bánh Trà Xanh</h3>
+        <p>Hương trà dịu nhẹ, kết hợp tinh tế cùng nhân ngọt.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Bánh Trung Thu Ngon | Liên hệ: 0123 456 789</p>
+  </footer>
+
+</body>
+</html>
